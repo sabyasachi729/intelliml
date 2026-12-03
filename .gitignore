@@ -1,0 +1,10 @@
+outputs/
+data/processed/
+data/cache/
+models/
+*.pkl
+*.joblib
+__pycache__/
+.venv/
+*.ipynb_checkpoints
+.pytest_cache/
